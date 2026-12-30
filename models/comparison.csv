@@ -1,0 +1,5 @@
+Test set,Model,Rows,Accuracy,Precision,Recall,F1
+ISOT,Old,7730,0.984,0.987,0.9774,0.9822
+ISOT,New,7730,0.984,0.9873,0.9771,0.9821
+Nigeria,Old,4,0.5,0.5,1.0,0.6667
+Nigeria,New,4,0.5,0.5,1.0,0.6667
